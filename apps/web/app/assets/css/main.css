@@ -1,0 +1,90 @@
+:root {
+  /* Brand Colors */
+  --color-primary: 124, 58, 237; /* Violet-600 */
+  --color-primary-dark: 109, 40, 217;
+  
+  /* Backgrounds */
+  --bg-body: 255, 255, 255;
+  --bg-surface: 249, 250, 251;
+  --bg-surface-2: 243, 244, 246;
+
+  /* Text */
+  --text-main: 17, 24, 39;
+  --text-muted: 107, 114, 128;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-body: 17, 24, 39; /* Gray-900 */
+    --bg-surface: 31, 41, 55;
+    --bg-surface-2: 55, 65, 81;
+    
+    --text-main: 249, 250, 251;
+    --text-muted: 156, 163, 175;
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: rgb(var(--bg-body));
+  color: rgb(var(--text-main));
+  margin: 0;
+  line-height: 1.6;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h1 {
+  font-size: 2.5rem;
+  background: linear-gradient(to right, rgb(var(--color-primary)), #db2777);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+p {
+  margin-bottom: 1.5em;
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  background-color: rgb(var(--bg-surface-2));
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+}
+
+pre {
+  background-color: rgb(var(--bg-surface));
+  padding: 1.5em;
+  border-radius: 12px;
+  overflow-x: auto;
+  border: 1px solid rgb(var(--bg-surface-2));
+}
+
+a {
+  color: rgb(var(--color-primary));
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+}

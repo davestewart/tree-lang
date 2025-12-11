@@ -1,21 +1,19 @@
 {
-  "name": "@tree-lang/web",
+  "name": "web",
   "private": true,
+  "type": "module",
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
-    "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "preview": "nuxt preview"
   },
   "dependencies": {
-    "@nuxt/content": "^2.9.0",
+    "@nuxt/content": "^3.9.0",
+    "better-sqlite3": "^12.5.0",
+    "nuxt": "^4.2.2",
     "@tree-lang/core": "workspace:*",
     "@tree-lang/editor": "workspace:*",
-    "nuxt": "^3.8.0",
-    "vue": "^3.3.0"
-  },
-  "devDependencies": {
-    "@types/node": "^20.0.0"
+    "@tree-lang/themes": "workspace:*"
   }
 }
