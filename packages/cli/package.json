@@ -1,0 +1,19 @@
+{
+  "name": "@tree-lang/cli",
+  "version": "0.0.0",
+  "bin": {
+    "tree": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc -w"
+  },
+  "dependencies": {
+    "@tree-lang/core": "workspace:*",
+    "commander": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
